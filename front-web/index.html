@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seda & Olivo | Fusión Tokio-Santorini</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Donde el Sol se encuentra con el Dragón</h1>
+            <p class="hero-subtitle">Una experiencia culinaria que desafía los sentidos.</p>
+            <a href="#reservas" class="cta-button">Reservar Ahora</a>
+        </div>
+    </header>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-section" id="menu">
+        <h2 class="section-title">Nuestra Carta <span class="neon-text">Fusión</span></h2>
+        
+        <div class="tabs-container">
+            <!-- Radio Button Hack for Tabs -->
+            <input type="radio" id="tab1" name="menu-tabs" checked>
+            <label for="tab1" class="tab-label">Tapas Fusión</label>
+            
+            <input type="radio" id="tab2" name="menu-tabs">
+            <label for="tab2" class="tab-label">Bento Mediterráneo</label>
+            
+            <div class="tab-content content1">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <h3>Patatas Bravas Wasabi</h3>
+                        <p>Patatas crujientes con alioli de wasabi y escamas de nori.</p>
+                        <span class="price">12€</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Croquetas de Yakitori</h3>
+                        <p>Pollo marinado en soja y jengibre, bechamel cremosa.</p>
+                        <span class="price">14€</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content content2">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <h3>Bento Ibérico</h3>
+                        <p>Jamón de bellota, sushi de queso manchego, aceitunas.</p>
+                        <span class="price">22€</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Gyozas de Rabo de Toro</h3>
+                        <p>Relleno tradicional cordobés en masa fina al vapor.</p>
+                        <span class="price">18€</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Gallery Section -->
+    <section class="gallery-section">
+        <h2 class="section-title">Galería <span class="neon-text">Visual</span></h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/dish1.png" alt="Plato Fusión 1">
+                <div class="gallery-overlay">
+                    <span>Alta Cocina</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/dish2.png" alt="Plato Fusión 2">
+                <div class="gallery-overlay">
+                    <span>Sabores Únicos</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/dish3.png" alt="Plato Fusión 3">
+                <div class="gallery-overlay">
+                    <span>Arte Comestible</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/dish4.png" alt="Plato Fusión 4">
+                <div class="gallery-overlay">
+                    <span>Dulce Final</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="reservation-section" id="reservas">
+        <h2 class="section-title">Reserva tu <span class="neon-text">Mesa</span></h2>
+        <form class="reservation-form">
+            <div class="form-group">
+                <label for="name">Nombre Completo</label>
+                <input type="text" id="name" required placeholder="Tu nombre">
+            </div>
+            <div class="form-group">
+                <label for="date">Fecha</label>
+                <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+                <label for="people">Personas</label>
+                <input type="number" id="people" min="1" max="10" required placeholder="Número de comensales">
+            </div>
+            <button type="submit" class="cta-button submit-btn">Confirmar Reserva</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Seda & Olivo. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

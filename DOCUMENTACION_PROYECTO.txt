@@ -1,0 +1,274 @@
+DOCUMENTACION DEL PROYECTO
+CHALLENGE_2_react_5-2-2026
+
+Restaurant Seda & Olivo
+
+Este proyecto tiene 3 partes:
+1. App movil con React Native/Expo
+2. App web con Next.js
+3. Sitio web estatico con HTML/CSS puro
+
+Es un restaurante de fusion japonesa y griega
+
+
+ESTRUCTURA DEL PROYECTO
+
+CHALLENGE_2_react_5-2-2026/
+- front-mobile/          app movil
+  - seda-olivo/
+- front-skils-web/       app web nextjs
+- front-web/             sitio estatico
+- Seda__olivo_202602091204_644ka_000/  backup
+- temp_frames_backup/    temporales
+- temp_nextjs_init/      temporales
+
+
+1. FRONT-MOBILE (React Native/Expo)
+
+Ubicacion: /front-mobile/seda-olivo/
+
+App movil para iOS y Android con React Native, Expo y TypeScript.
+Tiene navegacion con drawer (menu lateral) para las secciones del restaurante.
+
+Tecnologias:
+- React Native 0.81.5
+- Expo SDK ~54.0.33
+- Expo Router ~6.0.23
+- React Navigation Drawer
+- TypeScript ~5.9.2
+- React 19.1.0
+
+Carpetas:
+seda-olivo/
+  app/               carpeta principal (Expo Router)
+    _layout.tsx      layout raiz
+    index.tsx        pantalla de inicio
+    (drawer)/        navegacion drawer
+      _layout.tsx    config del drawer
+      home.tsx       pantalla home
+      menu.tsx       menu del restaurante
+      gallery.tsx    galeria
+      booking.tsx    reservas
+  assets/
+    images/          imagenes
+  app.json           config de Expo
+  package.json       dependencias
+  tsconfig.json      config TypeScript
+  babel.config.js    config Babel
+
+Comandos para crear el proyecto:
+npx create-expo-app seda-olivo --template
+npm install expo-router react-native-safe-area-context react-native-screens
+npm install react-native-gesture-handler react-native-reanimated
+npm install @react-navigation/drawer
+
+Comandos para ejecutar:
+cd front-mobile/seda-olivo
+npm install
+npm start
+npm run android
+npm run ios
+npm run web
+
+Nota: con npm start sale un QR que escaneas con Expo Go en el celular
+
+
+2. FRONT-SKILS-WEB (Next.js)
+
+Ubicacion: /front-skils-web/
+
+Descripcion:
+App web con Next.js 16, React 19 y TypeScript.
+Tiene animaciones con Framer Motion y estilos con Tailwind CSS.
+Secciones: menu, galeria, ubicacion, reservas, etc.
+
+Tecnologias:
+- Next.js 16.1.6
+- React 19.2.3
+- TypeScript 5
+- Tailwind CSS 4
+- Framer Motion 12.33.0
+- ESLint
+
+Carpetas:
+front-skils-web/
+  src/
+    app/               App Router de Next.js
+      layout.tsx       layout principal
+      page.tsx         pagina inicio
+      globals.css      estilos globales
+    components/        componentes
+      Navbar.tsx       navbar
+      Loader.tsx       loader
+      CameraScroll.tsx scroll parallax
+      HeroOverlays.tsx overlays del hero
+      sections/        secciones
+        ExperienceSection.tsx
+        GallerySection.tsx
+        MenuSection.tsx
+        LocationSection.tsx
+        ReservationSection.tsx
+        FAQSection.tsx
+        Footer.tsx
+    lib/
+      smoothScroll.ts  scroll suave
+  public/
+    frames/            recursos publicos
+  scripts/
+    build-frames-manifest.mjs
+  next.config.ts       config Next.js
+  tailwind.config.ts   config Tailwind
+  tsconfig.json        config TypeScript
+  postcss.config.mjs   config PostCSS
+  eslint.config.mjs    config ESLint
+  package.json         dependencias
+
+Comandos para crear el proyecto:
+npx create-next-app@latest front-skils-web --typescript --tailwind --app --no-src-dir
+npm install framer-motion
+
+Comandos para ejecutar:
+cd front-skils-web
+npm install
+npm run dev       (http://localhost:3000)
+npm run build     (compilar produccion)
+npm run start     (ejecutar produccion)
+npm run lint
+
+Nota: ejecuta automaticamente el script build-frames-manifest.mjs antes de dev o build
+
+
+3. FRONT-WEB (HTML/CSS estatico)
+
+Ubicacion: /front-web/
+
+Descripcion:
+Sitio web estatico con HTML5, CSS3 y JavaScript vanilla.
+Diseño responsive con efectos visuales, tabs, formularios y animaciones CSS.
+Sin frameworks, maximo rendimiento.
+
+Tecnologias:
+- HTML5
+- CSS3 (Flexbox, Grid, Animations)
+- JavaScript Vanilla
+- Google Fonts (Montserrat, Orbitron)
+
+Carpetas:
+front-web/
+  index.html       pagina principal
+  style.css        estilos
+  assets/          recursos (imagenes)
+
+Caracteristicas:
+Caracteristicas:
+- Hero section con overlays
+- Tabs con radio buttons (sin JS)
+- Menu interactivo
+- Galeria de imagenes
+- Formulario de reservas
+- FAQ
+- Footer
+- 100% responsive
+- Efectos hover y transiciones
+- Efectos neon y gradientes
+
+Comandos para crear el proyecto:
+mkdir front-web
+cd front-web
+touch index.html style.css
+mkdir assets
+
+Comandos para ejecutar:
+Doble click en index.html
+
+O con servidor local:
+python3 -m http.server 8000     (http://localhost:8000)
+npx http-server -p 8000         (http://localhost:8000)
+php -S localhost:8000           (http://localhost:8000)
+
+O con VS Code: instalar Live Server y click derecho en index.html
+
+
+CARPETAS TEMPORALES
+
+Seda__olivo_202602091204_644ka_000/  backup del 9/02/2026
+temp_frames_backup/                  backup temporal
+temp_nextjs_init/                    temp de nextjs
+
+Estas carpetas son versiones viejas o temporales, no son necesarias.
+
+
+COMPARACION DE LOS 3 FRONTENDS
+
+                 FRONT-MOBILE      FRONT-SKILS-WEB   FRONT-WEB
+Plataforma       iOS/Android/Web   Web               Web
+Framework        React Native      Next.js 16        HTML/CSS puro
+Lenguaje         TypeScript        TypeScript        JavaScript
+Navegacion       Drawer lateral    Scroll/Links      Scroll/Tabs
+Estado           React Hooks       React Hooks       CSS/JS Vanilla
+Animaciones      Reanimated        Framer Motion     CSS Animations
+Estilos          StyleSheet/CSS    Tailwind CSS      CSS puro
+Build            Expo              Next.js           No requiere
+Complejidad      Media-Alta        Alta              Baja
+Dependencias     Muchas            Varias            Ninguna
+Tiempo carga     App nativa        SSR optimizado    Muy rapido
+SEO              N/A               Excelente         Basico
+
+
+REQUISITOS DEL SISTEMA
+
+Para todos:
+- Node.js 20+
+- npm o yarn
+- Editor de codigo (VS Code)
+- Git
+
+Para front-mobile:
+- Expo CLI (con npx)
+- Expo Go app en el celular
+- Opcional: Android Studio o Xcode
+
+Para front-skils-web:
+- Navegador web moderno
+
+Para front-web:
+- Solo un navegador
+- Opcional: servidor HTTP local
+
+
+FLUJO DE TRABAJO
+
+1. Desarrollo:
+   - Clonar repo
+   - npm install en cada proyecto
+   - Ejecutar en dev con hot-reload
+
+2. Pruebas:
+   - Front-mobile: Expo Go o emuladores
+   - Front-skils-web: http://localhost:3000
+   - Front-web: abrir index.html
+
+3. Produccion:
+   - Front-mobile: eas build
+   - Front-skils-web: npm run build y deploy en Vercel/Netlify
+   - Front-web: subir archivos a hosting estatico
+
+
+RECURSOS
+
+Docs oficiales:
+- React Native: https://reactnative.dev/
+- Expo: https://docs.expo.dev/
+- Next.js: https://nextjs.org/docs
+- React: https://react.dev/
+- Tailwind CSS: https://tailwindcss.com/docs
+- Framer Motion: https://www.framer.com/motion/
+
+Comandos utiles:
+npm cache clean --force
+npm update
+npm list --depth=0
+npm audit
+node --version
+npm --version
+
